@@ -29,3 +29,7 @@
 ### その他リファレンスサイト
 **ruby**
 * http://miyamae.github.io/rubydoc-ja/2.1.0/#!/doc/index.html
+* http://ref.xaio.jp/ruby
+
+**jQuery**
+* http://s3pw.com/qrefy/
