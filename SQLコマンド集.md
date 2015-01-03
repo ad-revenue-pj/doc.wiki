@@ -25,6 +25,9 @@
 * コマンドと言うより、使い方を詳細に紹介している
 * DB全体を扱っており情報量多し
 
+**Oracle Database SQLリファレンス**
+* http://otndnld.oracle.co.jp/document/products/oracle10g/102/doc_cd/server.102/B19201-02/toc.html
+* なんか公式っぽい空気だけどサイトが酷い
 
 ### その他リファレンスサイト
 **ruby**
